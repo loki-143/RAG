@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+faiss-cpu
+sentence-transformers
+gitpython
+
+google-generativeai
+protobuf==4.25.3
+requests
+typing_extensions
